@@ -489,8 +489,8 @@ const TEXTS = {
         <h2>Information pursuant to § 5 DDG (German Digital Services Act)</h2>
         <p>Tierarztpraxis UrbanVet Berlin<br>
         Susanne Repanelis<br>
-        Fontanestraße 32<br>
-        12049 Berlin<br>
+        Friesenstraße 5<br>
+        10965 Berlin<br>
         Germany</p>
         <h2>Contact</h2>
         <p>Phone: <a href="tel:+491716494610">+49 171 64 94 610</a><br>
@@ -519,8 +519,8 @@ const TEXTS = {
         <h2>1. Controller</h2>
         <p>Susanne Repanelis<br>
         Tierarztpraxis UrbanVet Berlin<br>
-        Fontanestraße 32<br>
-        12049 Berlin, Germany<br>
+        Friesenstraße 5<br>
+        10965 Berlin, Germany<br>
         Phone: <a href="tel:+491716494610">+49 171 64 94 610</a><br>
         Email: <a href="mailto:info@urbanvet.de">info@urbanvet.de</a></p>
         <p>If you have questions about data protection or want to exercise your rights, you can reach us using these contact details.</p>
@@ -884,8 +884,8 @@ const TEXTS = {
         <h2>Angaben gemäß § 5 DDG</h2>
         <p>Tierarztpraxis UrbanVet Berlin<br>
         Susanne Repanelis<br>
-        Fontanestraße 32<br>
-        12049 Berlin</p>
+        Friesenstraße 5<br>
+        10965 Berlin</p>
         <h2>Kontakt</h2>
         <p>Telefon: <a href="tel:+491716494610">0171 64 94 610</a><br>
         E-Mail: <a href="mailto:info@urbanvet.de">info@urbanvet.de</a></p>
@@ -913,8 +913,8 @@ const TEXTS = {
         <h2>1. Verantwortliche</h2>
         <p>Susanne Repanelis<br>
         Tierarztpraxis UrbanVet Berlin<br>
-        Fontanestraße 32<br>
-        12049 Berlin<br>
+        Friesenstraße 5<br>
+        10965 Berlin<br>
         Telefon: <a href="tel:+491716494610">0171 64 94 610</a><br>
         E-Mail: <a href="mailto:info@urbanvet.de">info@urbanvet.de</a></p>
         <p>Bei Fragen zum Datenschutz oder wenn Sie Ihre Rechte ausüben möchten, erreichen Sie uns unter diesen Kontaktdaten.</p>
@@ -1289,8 +1289,8 @@ const getSeoData = ({ language, currentPage, currentPost }) => {
             availableLanguage: ['de', 'en'],
             address: {
               '@type': 'PostalAddress',
-              streetAddress: 'Fontanestrasse 32',
-              postalCode: '12049',
+              streetAddress: 'Friesenstrasse 5',
+              postalCode: '10965',
               addressLocality: 'Berlin',
               addressCountry: 'DE'
             }
@@ -1341,8 +1341,8 @@ const getSeoData = ({ language, currentPage, currentPost }) => {
           medicalSpecialty: ['Small Animal Medicine', 'Behavioral Medicine'],
           address: {
             '@type': 'PostalAddress',
-            streetAddress: 'Fontanestrasse 32',
-            postalCode: '12049',
+            streetAddress: 'Friesenstrasse 5',
+            postalCode: '10965',
             addressLocality: 'Berlin',
             addressCountry: 'DE'
           }
